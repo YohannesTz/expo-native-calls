@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoNativeCallsModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.nativecalls.ExpoNativeCallsModule"]
+  }
+}
