@@ -13,7 +13,9 @@
     "prepublishOnly": "expo-module prepublishOnly",
     "expo-module": "expo-module",
     "open:ios": "xed example/ios",
-    "open:android": "open -a \"Android Studio\" example/android"
+    "open:android": "open -a \"Android Studio\" example/android",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
   },
   "keywords": [
     "react-native",
@@ -28,7 +30,11 @@
   "author": "yohannesTz <yohannes222ethiopia@gmail.com> (https://github.com/YohannesTz)",
   "license": "MIT",
   "homepage": "https://github.com/YohannesTz/expo-native-calls#readme",
-  "dependencies": {},
+  "dependencies": {
+    "expo": "~54.0.7",
+    "react": "19.1.0",
+    "react-native": "0.81.4"
+  },
   "devDependencies": {
     "@types/react": "~19.1.0",
     "expo-module-scripts": "^5.0.7",
@@ -39,5 +45,15 @@
     "expo": "*",
     "react": "*",
     "react-native": "*"
+  },
+    "expo": {
+    "autolinking": {
+      "ios": {
+        "modulesClassNames": ["ExpoNativeCallsModule"]
+      },
+      "android": {
+        "modulesClassNames": ["ExpoNativeCallsModule"]
+      }
+    }
   }
 }

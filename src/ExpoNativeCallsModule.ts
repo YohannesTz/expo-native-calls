@@ -1,12 +1,11 @@
 import { NativeModule, requireNativeModule } from 'expo';
 
-import { ExpoNativeCallsModuleEvents } from './ExpoNativeCalls.types';
+export type ExpoNativeCallsModuleEvents = {};
 
 declare class ExpoNativeCallsModule extends NativeModule<ExpoNativeCallsModuleEvents> {
-  PI: number;
-  hello(): string;
-  setValueAsync(value: string): Promise<void>;
+  getBatteryLevelAsync(): Promise<number>;
+  getDeviceInfoAsync(): Promise<{ brand:string; model: string; os: string; version: string }>;
 }
 
-// This call loads the native module object from the JSI.
+
 export default requireNativeModule<ExpoNativeCallsModule>('ExpoNativeCalls');

@@ -1,0 +1,8 @@
+{
+  "android": {
+    "package": "com.anonymous.exponativecalls"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.exponativecalls"
+  }
+}
